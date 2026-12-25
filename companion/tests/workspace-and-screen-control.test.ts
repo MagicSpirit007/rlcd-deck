@@ -86,7 +86,7 @@ describe("D: Workspace management & safe PC target opening", () => {
     const folderRes = await openTargetOnPc("工作区", ws, "auto", { dryRun: true });
     expect(folderRes.ok).toBe(true);
     expect(folderRes.kind).toBe("folder");
-    expect(folderRes.resolved).toBe(ws);
+    expect(folderRes.resolved).toBe(fs.realpathSync.native(ws));
 
     const fileRes = await openTargetOnPc("todo.md", ws, "auto", { dryRun: true });
     expect(fileRes.ok).toBe(true);
