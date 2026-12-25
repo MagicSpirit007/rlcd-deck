@@ -1,0 +1,9 @@
+# rlcd-deck 16 MiB Flash partition table (M0 baseline: 4 MiB dual-OTA + 2 MiB LittleFS + 5 MiB assets/model)
+# Name,    Type, SubType,  Offset,   Size,     Flags
+nvs,       data, nvs,      0x9000,   24K,
+otadata,   data, ota,      0xf000,   8K,
+phy_init,  data, phy,      0x11000,  4K,
+ota_0,     app,  ota_0,    0x20000,  4M,
+ota_1,     app,  ota_1,    0x420000, 4M,
+storage,   data, littlefs, 0x820000, 2M,
+assets,    data, spiffs,   0xA20000, 5M,

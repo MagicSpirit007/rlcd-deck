@@ -1,0 +1,15 @@
+dependencies:
+  idf:
+    version: ">=6.0.0"
+  espressif/cjson:
+    version: "^1.7.19"
+  espressif/esp_codec_dev:
+    version: "1.5.11"
+  espressif/esp-sr:
+    version: "2.4.7"
+  espressif/esp_audio_codec:
+    version: "2.5.0"
+  lvgl/lvgl:
+    version: "9.5.0"
+  joltwallet/littlefs:
+    version: "^1.16.0"

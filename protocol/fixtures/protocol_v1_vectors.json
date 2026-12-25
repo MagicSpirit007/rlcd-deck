@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "protocolVersion": 1,
+  "crc16Check123456789Hex": "0x29B1",
+  "crc32Check123456789Hex": "0xCBF43926",
+  "logOkFrameHex": "AA 55 01 06 00 01 00 02 00 4F 4B 0F 3F",
+  "pixelMappingVectors": [
+    {
+      "label": "top-left",
+      "x": 0,
+      "y": 0,
+      "portraitX": 299,
+      "portraitY": 0,
+      "byteIndex": 74,
+      "bitPosition": 1,
+      "byteValueAfterClear": 253
+    },
+    {
+      "label": "top-right",
+      "x": 399,
+      "y": 0,
+      "portraitX": 299,
+      "portraitY": 399,
+      "byteIndex": 14999,
+      "bitPosition": 0,
+      "byteValueAfterClear": 254
+    },
+    {
+      "label": "bottom-left",
+      "x": 0,
+      "y": 299,
+      "portraitX": 0,
+      "portraitY": 0,
+      "byteIndex": 0,
+      "bitPosition": 7,
+      "byteValueAfterClear": 127
+    },
+    {
+      "label": "bottom-right",
+      "x": 399,
+      "y": 299,
+      "portraitX": 0,
+      "portraitY": 399,
+      "byteIndex": 14925,
+      "bitPosition": 6,
+      "byteValueAfterClear": 191
+    },
+    {
+      "label": "x1-y0",
+      "x": 1,
+      "y": 0,
+      "portraitX": 299,
+      "portraitY": 1,
+      "byteIndex": 74,
+      "bitPosition": 0,
+      "byteValueAfterClear": 254
+    },
+    {
+      "label": "x0-y1",
+      "x": 0,
+      "y": 1,
+      "portraitX": 298,
+      "portraitY": 0,
+      "byteIndex": 74,
+      "bitPosition": 3,
+      "byteValueAfterClear": 247
+    },
+    {
+      "label": "interior",
+      "x": 123,
+      "y": 234,
+      "portraitX": 65,
+      "portraitY": 123,
+      "byteIndex": 4591,
+      "bitPosition": 4,
+      "byteValueAfterClear": 239
+    }
+  ],
+  "calibrationPattern": {
+    "rawFile": "calibration_400x300.raw.bin",
+    "rawBytes": 15000,
+    "rawCrc32Hex": "0x622A34BD",
+    "packbitsFile": "calibration_400x300.packbits.bin",
+    "packbitsBytes": 5197,
+    "packbitsWireBytes": 5208,
+    "packbitsFrameSeq": 7,
+    "packbitsFrameCrc16Hex": "0xBB73"
+  },
+  "resyncStream": {
+    "file": "resync_stream.bin",
+    "totalBytes": 121,
+    "expectedFrames": [
+      {
+        "channel": 5,
+        "flags": 0,
+        "seq": 42,
+        "payloadUtf8": "{\"type\":\"heartbeat\",\"link_id\":\"m0\"}"
+      },
+      {
+        "channel": 6,
+        "flags": 0,
+        "seq": 43,
+        "payloadHex": "41 AA 55 01 06 00 42"
+      }
+    ]
+  }
+}

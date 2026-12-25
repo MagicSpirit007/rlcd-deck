@@ -1,0 +1,57 @@
+{
+  "name": "rlcd-deck-companion",
+  "version": "0.7.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "Windows PC companion for Waveshare ESP32-S3-RLCD-4.2 desktop companion & voice/emotion display",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MagicSpirit007/rlcd-deck.git",
+    "directory": "companion"
+  },
+  "homepage": "https://github.com/MagicSpirit007/rlcd-deck#readme",
+  "bugs": {
+    "url": "https://github.com/MagicSpirit007/rlcd-deck/issues"
+  },
+  "type": "module",
+  "bin": { "rlcd": "dist/cli.js" },
+  "scripts": {
+    "rlcd": "tsx src/cli.ts",
+    "icon": "tsx scripts/build-icon.ts",
+    "build": "tsc -p tsconfig.json && node scripts/build-windows-launcher.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "dev": "tsx src/index.ts",
+    "m0:probe-native": "tsx src/m0/probe-native.ts",
+    "m0:generate-fixtures": "tsx src/m0/generate-fixtures.ts",
+    "m0:bench-display": "tsx src/m0/bench-display.ts",
+    "m0:audio-probe": "tsx src/m0/audio-probe.ts",
+    "m1a:verify": "tsx src/m1a/verify-m1a.ts",
+    "m1b:verify": "tsx src/m1b/verify-m1b.ts",
+    "m2:verify": "tsx src/m2/verify-m2.ts",
+    "m3a:verify": "tsx src/m3a/verify-m3a.ts",
+    "m3b:verify": "tsx src/m3b/verify-m3b.ts",
+    "m4:verify": "tsx src/m4/verify-m4.ts"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@xterm/headless": "^6.0.0",
+    "koffi": "^3.5.1",
+    "node-pty": "^1.1.0",
+    "opusscript": "^0.1.1",
+    "pinyin-pro": "^3.29.5",
+    "serialport": "^13.0.0",
+    "sherpa-onnx-node": "^2.0.4",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.18.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
